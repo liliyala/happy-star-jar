@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <linearGradient id="cream" x2=".32" y2="1">
+      <stop stop-color="#fff1bb"/><stop offset="1" stop-color="#f4cb70"/>
+    </linearGradient>
+    <path id="paper" d="M77 29 Q90 6 103 29 L120 57 151 63 Q176 68 158 88 L136 111 140 143 Q142 168 119 157 L90 143 61 157 Q38 168 40 143 L44 111 22 88 Q4 68 29 63 L60 57Z"/>
+  </defs>
+  <rect width="180" height="180" fill="#FAF6EE" rx="36"/>
+  <use href="#paper" fill="#dbaf61" y="4"/>
+  <use href="#paper" fill="url(#cream)" stroke="#e6b655" stroke-width="3"/>
+  <path d="M90 21 90 94 60 57Z M90 94 162 70 136 111Z M90 94 90 143 43 154Z" fill="#fffae2" opacity=".34"/>
+  <path d="M90 94 120 57 161 70Z M90 94 136 111 138 152Z M90 94 44 111 19 73Z" fill="#e5a84a" opacity=".16"/>
+</svg>
